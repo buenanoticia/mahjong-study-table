@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mahjong-explanation-api",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://buenanoticia.github.io",
+    "REQUESTS_PER_MINUTE": "6",
+    "REQUESTS_PER_DAY": "200",
+    "REQUEST_TIMEOUT_MS": "35000"
+  }
+}

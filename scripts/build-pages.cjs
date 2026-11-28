@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const files = ['index.html', 'style.css', 'app.js', 'MAJIANG-LICENSE.txt'];
+const output = path.join(root, 'docs');
+fs.mkdirSync(output, { recursive: true });
+for (const file of files) fs.copyFileSync(path.join(root, 'dist', file), path.join(output, file));
+fs.writeFileSync(path.join(output, '.nojekyll'), '');
+console.log('GitHub Pages: docs/ (only static application assets; no server or secrets).');

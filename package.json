@@ -1,0 +1,22 @@
+{
+  "name": "mahjong-coach",
+  "version": "1.1.0",
+  "private": true,
+  "description": "最高位戦ルールの対局型麻雀学習アプリ",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "start": "python3 -m http.server 8766 --directory dist --bind 127.0.0.1",
+    "build:pages": "npm run build && node scripts/build-pages.cjs",
+    "ai:dev": "node --env-file=server/.dev.vars server/dev.mjs"
+  },
+  "dependencies": {
+    "@kobalab/majiang-core": "1.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

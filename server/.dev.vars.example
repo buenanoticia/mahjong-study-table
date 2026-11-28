@@ -1,0 +1,14 @@
+# このファイルを .dev.vars にコピーし、実際の値は .dev.vars のみに設定します。
+# 接続トークンはAPI提供元のキーとは別物です。32文字以上のランダム値にします。
+# 生成例: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+ACCESS_TOKEN=""
+ALLOWED_ORIGINS="http://127.0.0.1:8766,http://localhost:8766"
+# 利用する提供元のキーだけ設定してください。
+OPENAI_API_KEY=""
+ANTHROPIC_API_KEY=""
+GEMINI_API_KEY=""
+REQUESTS_PER_MINUTE="6"
+REQUESTS_PER_DAY="200"
+REQUEST_TIMEOUT_MS="35000"
+# 任意: 下記を有効にすると、デフォルト6モデルの代わりにこの一覧を使用します。
+# AI_MODELS_JSON='[{"id":"sol","label":"GPT-6.2 Sol","provider":"openai","model":"gpt-6.2-sol"}]'
